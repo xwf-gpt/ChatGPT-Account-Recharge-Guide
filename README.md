@@ -1,5 +1,7 @@
 # ChatGPT 充值前怎么确认账号？国内开通 Plus、Pro、Codex 避坑教程
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 国内用户开通 ChatGPT Plus、ChatGPT Pro 或 Codex 时，最容易忽略的不是套餐，而是账号。
 
 很多人付款后发现会员没有显示，最后才发现登录错了邮箱、Google 登录和邮箱登录不是同一个账号，或者手机端与电脑端使用了不同账户。
@@ -8,7 +10,7 @@
 
 国内 ChatGPT 自助开通入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ## 一、为什么容易充错 ChatGPT 账号？
 
@@ -79,7 +81,7 @@ ChatGPT 登录邮箱：
 打开国内自助开通页面：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 进入页面后，查看当前提供的 ChatGPT Plus、Pro 或 Codex 相关方案。
@@ -124,7 +126,7 @@ https://cwx.aixufei.com
 
 订单查询和自助开通入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 订单处理完成后，退出 ChatGPT 并重新登录，再查看当前套餐是否已经更新。
 
@@ -190,6 +192,6 @@ https://cwx.aixufei.com
 
 国内 ChatGPT Plus、Pro、Codex 自助开通和订单查询入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、处理时间及售后规则，请以网站实时页面说明为准。
